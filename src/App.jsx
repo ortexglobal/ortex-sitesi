@@ -119,7 +119,7 @@ function App() {
           <div>
             <h2 className="sol">Contact</h2>
             <p>📞 WhatsApp: +90 553 062 78 72</p>
-            <p>✉️ hsnmzgn7256@gmail.com</p>
+            <p>✉️ info@ortexglobal.com</p>
             <p>📍 Istanbul, Turkey</p>
             <a href={whatsapp} className="btn" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
           </div>
