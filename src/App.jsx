@@ -271,6 +271,8 @@ function App() {
 
       <footer className="footer">
         © {new Date().getFullYear()} ORTEX GLOBAL — Apparel Manufacturer, Istanbul, Turkey
+        <br />
+        <a href="mailto:info@ortexglobal.com">info@ortexglobal.com</a> · +90 553 062 78 72
       </footer>
     </>
   )
