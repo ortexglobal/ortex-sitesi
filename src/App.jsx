@@ -13,9 +13,9 @@ const urunler = [
 ]
 
 const kapasite = [
-  { deger: '30.000+', etiket: 'Pieces per month' },
+  { deger: '30,000+', etiket: 'Pieces per month' },
   { deger: '245', etiket: 'Machines' },
-  { deger: '300+', etiket: 'Operators' },
+  { deger: '300', etiket: 'Operators' },
   { deger: '5', etiket: 'Days for samples' },
 ]
 
@@ -39,7 +39,7 @@ const surec = [
   { no: '02', ad: 'Quotation', aciklama: 'We reply with price, MOQ and lead time.' },
   { no: '03', ad: 'Sampling', aciklama: 'Sample ready in about 5 days.' },
   { no: '04', ad: 'Approval', aciklama: 'You approve the sample.' },
-  { no: '05', ad: 'Production', aciklama: 'Bulk manufacturing in our facilities.' },
+  { no: '05', ad: 'Production', aciklama: 'Bulk manufacturing in our own and partner facilities.' },
   { no: '06', ad: 'Quality Control', aciklama: 'Checked, measured and packed in cartons.' },
   { no: '07', ad: 'Shipping', aciklama: 'Delivery to your country.' },
 ]
@@ -71,6 +71,20 @@ const fotoStil = {
   marginBottom: '14px',
 }
 
+const koyuAciklamaStil = {
+  color: '#d5dee7',
+}
+
+const koyuNotStil = {
+  color: '#ffffff',
+  fontSize: '20px',
+  fontWeight: 600,
+  lineHeight: 1.6,
+  textAlign: 'center',
+  maxWidth: '800px',
+  margin: '40px auto 0',
+}
+
 function App() {
   const [menuAcik, setMenuAcik] = useState(false)
   const whatsapp = 'https://wa.me/905530627872'
@@ -87,8 +101,8 @@ function App() {
       <header className="header">
         <div className="container header-ic">
           <a href="#top" className="logo">ORTEX <span>GLOBAL</span></a>
-          <button className="menu-btn" onClick={() => setMenuAcik(!menuAcik)}>☰</button>
-          <nav className={menuAcik ? 'nav acik' : 'nav'}>
+          <button className="menu-btn" aria-label="Menu" onClick={() => setMenuAcik(!menuAcik)}>☰</button>
+          <nav className={menuAcik ? 'nav acik' : 'nav'} onClick={() => setMenuAcik(false)}>
             <a href="#services">Capabilities</a>
             <a href="#facilities">Facilities</a>
             <a href="#products">Production</a>
@@ -105,7 +119,7 @@ function App() {
           <h1>Apparel Production Partner in Turkey</h1>
           <p className="alt">
             We manufacture to your own designs, patterns and labels —
-            from sampling to cartons, in our own facilities and with our
+            from sampling to cartons, in our own facility and with our
             partner workshops.
           </p>
           <div className="hero-btns">
@@ -138,7 +152,9 @@ function App() {
       <section id="facilities" className="bolum koyu">
         <div className="container">
           <h2>Our Facilities</h2>
-          <p className="aciklama aciklama-koyu">Two production locations, one management.</p>
+          <p className="aciklama aciklama-koyu" style={koyuAciklamaStil}>
+            Our own facility in Istanbul, backed by partner capacity in Batman.
+          </p>
           <div className="grid">
             {tesisler.map((t) => (
               <div className="kart koyu-kart" key={t.ad}>
@@ -147,9 +163,9 @@ function App() {
               </div>
             ))}
           </div>
-          <p className="koyu-not">
-            Currently producing 30.000 pieces per month for a Turkish brand,
-            with carton delivery and our own invoicing.
+          <p className="koyu-not" style={koyuNotStil}>
+            Currently producing around 30,000 pieces per month for a Turkish
+            company, with carton delivery and our own invoicing.
           </p>
         </div>
       </section>
@@ -220,7 +236,7 @@ function App() {
           <div className="kutu">
             <strong>Why work with us</strong>
             <ul>
-              <li>Own facility plus partner capacity — no capacity limits</li>
+              <li>Own facility plus partner capacity for larger orders</li>
               <li>Sampling in about 5 days</li>
               <li>Private label with your own branding</li>
               <li>Carton packing and worldwide shipping</li>
@@ -235,7 +251,7 @@ function App() {
           <div>
             <h2 className="sol">Contact</h2>
             <p>📞 WhatsApp: +90 553 062 78 72</p>
-            <p>✉️ info@ortexglobal.com</p>
+            <p>✉️ <a href="mailto:info@ortexglobal.com">info@ortexglobal.com</a></p>
             <p>📍 Istanbul, Turkey</p>
             <a href={whatsapp} className="btn" target="_blank" rel="noreferrer">Chat on WhatsApp</a>
           </div>
