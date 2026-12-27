@@ -13,7 +13,7 @@ const urunler = [
 ]
 
 const kapasite = [
-  { deger: '30,000+', etiket: 'Pieces per month' },
+  { deger: '50,000+', etiket: 'Pieces per month' },
   { deger: '245', etiket: 'Machines' },
   { deger: '300', etiket: 'Operators' },
   { deger: '5', etiket: 'Days for samples' },
@@ -164,8 +164,8 @@ function App() {
             ))}
           </div>
           <p className="koyu-not" style={koyuNotStil}>
-            Currently producing around 30,000 pieces per month for a Turkish
-            company, with carton delivery and our own invoicing.
+            Average output of 50,000 pieces per month, scalable up to 100,000
+            with our partner facilities, depending on style and lead time.
           </p>
         </div>
       </section>
